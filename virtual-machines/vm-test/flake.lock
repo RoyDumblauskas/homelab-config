@@ -1,17 +1,17 @@
 {
   "nodes": {
-    "gitea": {
+    "leantime": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "path": "../../homelab-services/gitea",
+        "path": "../../homelab-services/leantime",
         "type": "path"
       },
       "original": {
-        "path": "../../homelab-services/gitea",
+        "path": "../../homelab-services/leantime",
         "type": "path"
       },
       "parent": []
@@ -50,7 +50,7 @@
     },
     "root": {
       "inputs": {
-        "gitea": "gitea",
+        "leantime": "leantime",
         "nixpkgs": "nixpkgs",
         "postgresql-db": "postgresql-db"
       }
